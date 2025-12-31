@@ -1,0 +1,195 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", system-ui, monospace;
+}
+
+/* =========================
+   ROOT COLORS
+========================= */
+:root {
+  --bg: #050607;
+  --panel: #0b0d0f;
+  --border: rgba(255, 255, 255, 0.08);
+  --text-main: #e6e6e6;
+  --text-dim: #9aa0a6;
+  --accent: #00e0ff;
+  --accent-soft: rgba(0, 224, 255, 0.15);
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background: radial-gradient(circle at top, #0b0d0f, #020203);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-main);
+}
+
+/* =========================
+   APP WRAPPER
+========================= */
+.app {
+  width: 100%;
+  max-width: 420px;
+  padding: 16px;
+}
+
+/* =========================
+   HEADER
+========================= */
+.app-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-size: 2.4rem;
+  letter-spacing: 4px;
+  color: var(--accent);
+}
+
+.subtitle {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  letter-spacing: 1px;
+  margin-top: 6px;
+}
+
+/* =========================
+   PANEL
+========================= */
+.panel {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.03),
+    rgba(255, 255, 255, 0.01)
+  );
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 0 40px rgba(0, 224, 255, 0.05);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+.section {
+  margin-bottom: 14px;
+}
+
+.section label {
+  display: block;
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+/* =========================
+   INPUT
+========================= */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text-main);
+  outline: none;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+/* =========================
+   BOXES
+========================= */
+.box {
+  min-height: 48px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--text-main);
+  word-wrap: break-word;
+}
+
+/* =========================
+   EXECUTE BUTTON
+========================= */
+.exec-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.exec-btn:hover {
+  background: var(--accent-soft);
+}
+
+.exec-btn:active {
+  transform: scale(0.98);
+}
+
+/* =========================
+   DESKTOP ENHANCEMENTS
+========================= */
+@media (min-width: 768px) {
+  .app {
+    max-width: 520px;
+  }
+
+  .logo {
+    font-size: 2.8rem;
+  }
+
+  .panel {
+    padding: 20px;
+  }
+}
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.mic-btn {
+  flex: 0 0 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mic-btn:hover {
+  background: var(--accent-soft);
+}
+
+.mic-btn.listening {
+  background: var(--accent);
+  color: #000;
+  box-shadow: 0 0 15px var(--accent);
+}

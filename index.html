@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EDEMA — Offline Assistant</title>
+
+  <!-- Optional but recommended -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Your existing CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <header class="app-header">
+      <h1 class="logo">エデマ</h1>
+      <p class="subtitle">SYSTEM.EDEMA // AI_CORE (Offline)</p>
+    </header>
+
+    <main class="panel">
+
+      <section class="section">
+        <label>USER_INPUT_STREAM</label>
+        <input
+          id="textInput"
+          type="text"
+          placeholder="Type command..."
+          autocomplete="off"
+        />
+      </section>
+
+      <section class="section">
+        <label>SYSTEM_STATE</label>
+        <div class="box system-box">
+          AWAITING_COMMAND...
+        </div>
+      </section>
+
+      <section class="section">
+        <label>CORE_RESPONSE_DATA</label>
+        <div class="box response-box" id="responseBox">
+          IDLE_STATE
+        </div>
+      </section>
+
+      <button id="executeBtn" class="exec-btn">
+        EXECUTE_COMMAND
+      </button>
+      <div class="controls">
+      <button id="executeBtn" class="exec-btn">EXECUTE_COMMAND</button>
+       <button id="micBtn" class="mic-btn">🎙</button>
+      </div>
+
+
+    </main>
+
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>
